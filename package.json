@@ -1,0 +1,22 @@
+{
+  "name": "micro-mastery-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "微精通：离线单机学习 APP，支持 GitHub Pages 和 Capacitor Android 壳。",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:sync": "vite build && npx cap sync android",
+    "cap:open": "npx cap open android",
+    "cap:run": "vite build && npx cap run android"
+  },
+  "devDependencies": {
+    "vite": "^7.1.3"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.2",
+    "@capacitor/cli": "^7.4.2",
+    "@capacitor/core": "^7.4.2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "com.weijingtong.app",
+  "appName": "微精通",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
